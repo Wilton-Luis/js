@@ -1,0 +1,6 @@
+nome = str(input("Nome: "))
+idade = int(input("Idade: "))
+altura = float(input("Altura(m): "))
+print(f"{nome} -> {type(nome)}")
+print(f"{idade} -> {type(idade)}")
+print(f"{altura} -> {type(altura)}")
